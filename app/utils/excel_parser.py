@@ -199,7 +199,7 @@ def parse_workbook_rows(file_bytes: bytes) -> List[dict]:
                         'tanggalAR': today_str,
                         'agingMonths': aging_m,
                         'agingBucket': bucket_name,
-                        'statusLayakTagih': 'Layak Tagih',
+                        'statusLayakTagih': 'Tidak Layak Tagih' if cat_name == 'KOREKSI' else 'Layak Tagih',
                         'statusInvoice': status_invoice,
                         'kategoriBelumInvoiced': kategori_belum,
                         'isUpdated': True,
